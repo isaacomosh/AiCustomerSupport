@@ -43,7 +43,7 @@ vectors = embed(document)
 print(vectors[0])
 
 #STORING THE EMBEDDING IN DATABASE
-database=[]
+database=[1,2,3,4,5]
 for document, vector in zip(documents,vectors):
 database.append({"text":document,"embedding":vector})
      The database looks like this:
