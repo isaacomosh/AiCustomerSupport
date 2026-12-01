@@ -38,7 +38,7 @@ def embed(texts):
     "Custom suits take approximately 7 business days to complete."
 ]
 
-vectors = embed(documents)
+vectors = embed(document)
 
 print(vectors[0])
 
