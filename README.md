@@ -85,7 +85,7 @@ When  user asks a question the retrieval mechanism springs into action:
    my_project/
       rag/
          __init__.py-makes rag a Python packaget
-         config.py-Stores RAG configuration an
+         config.py-Stores RAG configuration 
          loader.py-Loads documents and data
          chunker.py-Splits documents into chunks
          embeddings.py-Converts text into vectors
