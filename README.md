@@ -88,7 +88,7 @@ When  user asks a question the retrieval mechanism springs into action:
          config.py-Stores RAG configuration 
          loader.py-Loads documents and data
          chunker.py-Splits documents into chunks
-         embeddings.py-Converts text into vectors
+         embeddings.py-Converts text into vectors..
          vector_store.py-Manages ChromaDB storage and search
          retriever.py-Finds relevant chunk
          
