@@ -89,6 +89,6 @@ When  user asks a question the retrieval mechanism springs into action:
          loader.py-Loads documents and data
          chunker.py-Splits documents into chunks
          embeddings.py-Converts text into vectors..
-         vector_store.py-Manages ChromaDB storage and search
+         vector_store.py-Manages ChromaDB storage and search/
          retriever.py-Finds relevant chunk
          
